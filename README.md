@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Extract and copy text from any image directly inside your browser.</strong><br />
-  Live at <a href="https://copyfromimage.com">copyfromimage.com</a>. Powered by Tesseract.js WebAssembly with 103 OCR languages, multi-language detection, and zero image uploads.
+  Live at <a href="https://copyfromimage.com">copyfromimage.com</a>. Powered by Tesseract.js WebAssembly with 102 OCR languages, multi-language detection, and zero image uploads.
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
     <img src="https://img.shields.io/badge/live-copyfromimage.com-4F46E5?logo=googlechrome&logoColor=white" alt="Open live app at copyfromimage.com" />
   </a>
   <a href="assets/scripts/ocr.ts">
-    <img src="https://img.shields.io/badge/OCR-103%20languages-169B78" alt="103 supported OCR languages" />
+    <img src="https://img.shields.io/badge/OCR-102%20languages-169B78" alt="102 supported OCR languages" />
   </a>
   <a href="#privacy-and-local-processing">
     <img src="https://img.shields.io/badge/privacy-100%25%20on--device-181D2C" alt="100 percent on-device processing" />
@@ -40,8 +40,8 @@ Paste a screenshot, drop a file, or pick an image. Recognition runs inside a bro
 
 Open **[copyfromimage.com](https://copyfromimage.com)** in any modern desktop or mobile browser:
 
-1. **Add an image:** Press `Ctrl+V` or `Cmd+V` to paste from your clipboard, drag and drop a file, or click **Upload an image**. Supported formats are JPEG, PNG, WebP, BMP, and PBM.
-2. **Choose languages:** English is selected by default. Pick one or multiple languages from 103 supported options in `assets/scripts/ocr.ts` (including Spanish, French, German, Japanese, Korean, Simplified and Traditional Chinese, Arabic, Russian, Thai, and Vietnamese).
+1. **Add an image:** Press `Ctrl+V` or `Cmd+V` to paste from your clipboard, drag and drop a file, or click **Upload an image**. Supported formats are JPEG, PNG, WebP, and BMP.
+2. **Choose languages:** English is selected by default. Pick one or multiple languages from 102 supported options in `assets/scripts/ocr.ts` (including Spanish, French, German, Japanese, Korean, Simplified and Traditional Chinese, Arabic, Russian, Thai, and Vietnamese).
 3. **Extract and copy:** Click **Extract Text**, check the confidence indicator (`>= 80` green, `50-79` amber, `< 50` red), and copy the result to your clipboard in one click.
 
 ## Privacy and local processing
@@ -55,7 +55,7 @@ Open **[copyfromimage.com](https://copyfromimage.com)** in any modern desktop or
 | Feature | copyfromimage.com (this repo) | Typical free online OCR sites | Cloud Vision OCR APIs |
 | :--- | :--- | :--- | :--- |
 | **Where images are processed** | Locally in your browser (WebAssembly) | Uploaded to third-party servers | Uploaded to cloud API endpoints |
-| **Languages** | 103 languages, multi-language selection | Usually 1 language per upload | 50 to 100+ languages |
+| **Languages** | 102 languages, multi-language selection | Usually 1 language per upload | 50 to 100+ languages |
 | **Input methods** | Clipboard paste, drag and drop, file picker | File upload (often rate-limited) | Programmatic HTTP calls |
 | **Sign-up or ads** | None | Ads, CAPTCHAs, or page limits | API key and billing required |
 | **Self-hostable** | Yes (static Nuxt build, AGPL-3.0) | No | No |
